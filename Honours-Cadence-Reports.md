@@ -1,4 +1,4 @@
-# Yaser Alkayale Honours
+# Yaser Alkayale Honours, supervisor: Dr. Norbert Zeh
 
 ## Monday January 15, 2018
 ### What did I do this week?
