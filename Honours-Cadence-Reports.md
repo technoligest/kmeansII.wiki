@@ -6,6 +6,15 @@
 ### Where am I stuck?
 ### What is the plan for next week?
 
+
+## Monday January 15, 2018
+### What did I do this week?
+### What did I learn this week?
+### Where am I stuck?
+### What is the plan for next week?
+
+==================================
+
 ## Monday January 22, 2018
 ### What did I do this week?
 Rebased the project from my home desktop which now allows me to develop again. YES.
