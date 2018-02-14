@@ -12,7 +12,7 @@
 ### What did I do this week?
 - Wrote script that will generate the datasets
 - Wrote script to generate 5 different datsets and plot them for visualization
-- Ran 
+- Ran experiments comparing kmeans-consensus with kmeanspp
 ### What did I learn this week?
 - Kmeans preforms INCREDIBLY good when the right number of clusters is selected. It does well in both running time and the accuracy of choosing the clusters if the right number of clusters is picked and the clusters are well separable.
 - Exprimental results that kmeans-consensus is as good as kmeanspp.
