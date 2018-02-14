@@ -8,6 +8,22 @@
 ### What is the plan for next week?
 -->
 
+## Monday February 12, 2018
+### What did I do this week?
+- Wrote script that will generate the datasets
+- Wrote script to generate 5 different datsets and plot them for visualization
+- Ran 
+### What did I learn this week?
+- Kmeans preforms INCREDIBLY good when the right number of clusters is selected. It does well in both running time and the accuracy of choosing the clusters if the right number of clusters is picked and the clusters are well separable.
+- Exprimental results that kmeans-consensus is as good as kmeanspp.
+- For kmeans-consensus, we can just use regular kmeans in the different rounds rather than using kmeanspp.
+### Where am I stuck?
+- Installing latex and getting it to work
+
+### What is the plan for next week?
+- Finish the abstract
+- Have code that can help determine the right number of clusters through finding cliques.
+
 ## Monday January 30, 2018
 ### What did I do this week?
 - Added extra data to different classes and did a bit of cleaning up. *Very proud of how easy it was to do all this*.
