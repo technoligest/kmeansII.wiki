@@ -24,6 +24,8 @@
 - Finish the abstract
 - Have code that can help determine the right number of clusters through finding cliques.
 
+***
+
 ## Monday January 30, 2018
 ### What did I do this week?
 - Added extra data to different classes and did a bit of cleaning up. *Very proud of how easy it was to do all this*.
@@ -46,7 +48,7 @@
 - Start writing the thesis.
 - Book defence date.
 
-==================================
+***
 
 ## Monday January 22, 2018
 ### What did I do this week?
