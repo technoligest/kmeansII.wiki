@@ -19,6 +19,7 @@
 - For kmeans-consensus, we can just use regular kmeans in the different rounds rather than using kmeanspp.
 ### Where am I stuck?
 - Installing latex and getting it to work
+- How do I show mathematically that the new seeding process is good? What are the exact criteria that should be used.
 
 ### What is the plan for next week?
 - Finish the abstract
